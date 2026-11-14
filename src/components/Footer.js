@@ -71,7 +71,7 @@ export default function Footer() {
       <div className="footer-bottom">
         <p>
           © {new Date().getFullYear()} Eluvina Aesthetics. All rights reserved. |
-          <a href="#"> Privacy Policy</a> |
+          <Link href="/privacy-policy"> Privacy Policy</Link> |
           <a href="#"> Terms of Service</a>
         </p>
       </div>
