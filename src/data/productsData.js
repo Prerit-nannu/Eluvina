@@ -97,8 +97,8 @@ export const productsData = [
     subCategory: "Hair Serum",
     name: "Anable Anti Hairfall and Hair Regrowth Serum",
     image: "/images/products/anable_hair_serum.avif",
-    mrp: 1300,
-    price: 1170,
+    mrp: 1299,
+    price: 1299,
     description: "Advanced Hair Growth & Density Serum formulated with 3% Redensyl, 3% Procapil, 2% Anagain, SpecPed SC Complex & Trifolium Pratense (50 ml).",
     benefits: [
       "Clinically active formula: AnaGain, Procapil & Redensyl",
